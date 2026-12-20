@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420"><g fill="none" stroke="#2f6b54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5">
+<defs><g id="b"><ellipse rx="13" ry="8.5" transform="rotate(-35)"/><path d="M-11 5Q0-1 11-5" transform="rotate(-35) scale(.8)"/></g>
+<g id="s"><path d="M0-9V9M-9 0H9M-6-6L6 6M-6 6L6-6"/></g></defs>
+<!-- cup + saucer -->
+<g transform="translate(30 38)"><path d="M0 14H58V38Q58 58 29 58Q0 58 0 38ZM58 20H66Q74 20 74 30T64 42H57"/><ellipse cx="32" cy="66" rx="46" ry="8"/><path d="M10 6Q14 0 10-6M26 6Q30 0 26-6M42 6Q46 0 42-6"/></g>
+<!-- pour-over -->
+<g transform="translate(180 30)"><path d="M0 0H56L42 34H14ZM-4 0H60M14 34L2 76H54L42 34"/><path d="M8 60H48"/></g>
+<!-- kettle -->
+<g transform="translate(300 40)"><path d="M10 30Q10 20 40 20T70 30L66 74H14Z"/><path d="M70 36Q92 30 98 16"/><path d="M10 40Q-6 38-8 26"/><path d="M34 20Q40 10 46 20M40 10V6"/></g>
+<!-- grinder -->
+<g transform="translate(40 170)"><path d="M0 20H44V70H0ZM6 20L10 6H34L38 20"/><path d="M22 6V-8H36M32-8V-14"/><rect x="8" y="42" width="28" height="12" rx="2"/></g>
+<!-- latte cup -->
+<g transform="translate(150 190)"><path d="M0 0H64V30Q64 56 32 56Q0 56 0 30ZM64 8H72Q82 8 82 20T66 32"/><ellipse cx="32" cy="2" rx="30" ry="6"/><path d="M22 2Q32-3 42 2M28 3Q32 0 36 3"/><ellipse cx="34" cy="66" rx="48" ry="8"/></g>
+<!-- glass -->
+<g transform="translate(290 180)"><path d="M0 0H50L46 66Q45 72 38 72H12Q5 72 4 66ZM6 24H46"/><path d="M34 0L40-26"/></g>
+<!-- scoop with beans -->
+<g transform="translate(30 300)"><path d="M0 20Q0 0 30 0T60 20L50 44H10Z"/><use href="#b" x="22" y="22"/><use href="#b" x="40" y="26"/></g>
+<!-- french press -->
+<g transform="translate(150 300)"><path d="M0 14H44V70H0ZM-2 14L2 4H42L46 14M22 4V-10M14-10H30M44 26H54V54H44"/><path d="M0 34H44"/></g>
+<!-- jar -->
+<g transform="translate(290 290)"><path d="M6 12H64V70Q64 78 56 78H14Q6 78 6 70ZM2 4H68V12H2Z"/><use href="#b" x="26" y="48"/><use href="#b" x="46" y="38"/></g>
+<!-- beans & anise -->
+<use href="#b" x="118" y="50"/><use href="#b" x="260" y="120"/><use href="#b" x="118" y="150"/><use href="#b" x="390" y="150"/><use href="#b" x="250" y="270"/><use href="#b" x="120" y="280"/><use href="#b" x="395" y="270"/><use href="#b" x="20" y="410"/><use href="#b" x="260" y="395"/>
+<use href="#s" x="130" y="110"/><use href="#s" x="400" y="110"/><use href="#s" x="270" y="215"/><use href="#s" x="110" y="250"/><use href="#s" x="22" y="130"/><use href="#s" x="370" y="395"/><use href="#s" x="140" y="400"/>
+</g></svg>
